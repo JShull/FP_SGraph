@@ -12,6 +12,10 @@ See the updated ChangeLog for 0.2.0 as there is a simplified version that is jus
 
 ### Ways to Extend
 
+## Diagnostics
+
+Add `FP_VERBOSE_DIAGNOSTICS` to the active build profile's Scripting Define Symbols to trace graph event data replacement. Warnings and errors remain enabled without the symbol.
+
 ## Dependencies
 
 Please see the [package.json](./package.json) file for more information.

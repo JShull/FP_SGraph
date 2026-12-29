@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-28
+
+- Remove the ignored `[SerializeField]` attribute from `FPMonoEvent.eventState`. Authored graph settings remain editable in the Inspector.
+- Use the shared `FP_VERBOSE_DIAGNOSTICS` symbol to log graph event data replacement.
+
 ## [0.5.0] - 2025-07-07
 
 FP_Installer support added and fixed small obsolete code requirement in Samples.

@@ -43,7 +43,8 @@ namespace FuzzPhyte.SGraph
         protected Dictionary<SequenceStatus,bool> useHelpers = new Dictionary<SequenceStatus, bool>();
         [Tooltip("If we want to use the helpers we need a timer")]
         public FPHelperTimer HelperManager;
-        [SerializeField]
+
+        // Built at runtime from the authored starting state, transitions and requirements.
         protected FPEventState eventState;
         
         public FPEventState EventState
@@ -102,7 +103,9 @@ namespace FuzzPhyte.SGraph
             {
                 StartingState = passedStartingState;
                 //use passed data instead of data maybe in the editor
-                Debug.LogWarning($"Clearing FPMonoEvent Data and adding in passed data...");
+#if FP_VERBOSE_DIAGNOSTICS
+                Debug.Log("[FPMonoEvent] Replacing event data with the supplied data.", this);
+#endif
                 BuildTransitions(passedTransitionData);
             }
             //build out event requirement data from transition data
@@ -129,7 +132,9 @@ namespace FuzzPhyte.SGraph
             {
                 StartingState = passedStartingState;
                 //use passed data instead of data maybe in the editor
-                Debug.LogWarning($"Clearing FPMonoEvent Data and adding in passed data...");
+#if FP_VERBOSE_DIAGNOSTICS
+                Debug.Log("[FPMonoEvent] Replacing event data with the supplied data.", this);
+#endif
                 BuildTransitions(passedTransitionData);
             }
             if (passedRequirements != null)
