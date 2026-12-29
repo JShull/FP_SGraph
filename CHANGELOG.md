@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-28
+
+- Remove the unused Unity Serialization dependency and the two sample Editor assembly references. Graph data and scene bindings are unchanged.
+- Use GetEntityId() for sample node identifiers and Inspector preferences so the samples compile in Unity 6000.7.
+
 ## [0.6.0] - 2026-12-28
 
 - Remove the ignored `[SerializeField]` attribute from `FPMonoEvent.eventState`. Authored graph settings remain editable in the Inspector.

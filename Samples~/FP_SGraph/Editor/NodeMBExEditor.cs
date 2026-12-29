@@ -23,8 +23,9 @@ namespace FuzzPhyte.SGraph.Editor
         private void SetKeys()
         {
             NodeMBEx nodeMonoScript = (NodeMBEx)target;
-            ShowConnectionsKey = nodeMonoScript.GetInstanceID() + "_ShowConnections";
-            ShowRequirementsKey = nodeMonoScript.GetInstanceID() + "_ShowRequirements";
+            var nodeId = nodeMonoScript.GetEntityId().ToString();
+            ShowConnectionsKey = nodeId + "_ShowConnections";
+            ShowRequirementsKey = nodeId + "_ShowRequirements";
         }
         private void OnDisable()
         {

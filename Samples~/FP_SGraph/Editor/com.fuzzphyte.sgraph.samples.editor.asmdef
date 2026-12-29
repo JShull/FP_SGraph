@@ -5,8 +5,6 @@
         "com.fuzzphyte.sgraph.samples",
         "com.fuzzphyte.sgraph",
         "com.fuzzphyte.sgraph.editor",
-        "Unity.Serialization",
-        "Unity.Serialization.Editor",
         "com.fuzzphyte.utility",
         "com.fuzzphyte.utility.editor"
     ],

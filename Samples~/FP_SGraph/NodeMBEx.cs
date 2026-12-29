@@ -43,7 +43,7 @@ namespace FuzzPhyte.SGraph.Samples
             //new runtime data node
             if(SharpData==null)
             {
-                SharpData = new SGNode(this.gameObject.GetInstanceID().ToString());
+                SharpData = new SGNode(gameObject.GetEntityId().ToString());
             }
             
             //starting state from TemplateData
@@ -102,7 +102,7 @@ namespace FuzzPhyte.SGraph.Samples
         {
             if(SharpData==null)
             {
-                SharpData = new SGNode(this.gameObject.GetInstanceID().ToString());
+                SharpData = new SGNode(gameObject.GetEntityId().ToString());
             }
             return SharpData;
         }

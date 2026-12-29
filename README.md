@@ -18,7 +18,7 @@ Add `FP_VERBOSE_DIAGNOSTICS` to the active build profile's Scripting Define Symb
 
 ## Dependencies
 
-Please see the [package.json](./package.json) file for more information.
+Install FP Utility alongside SGraph. Unity Mathematics is declared in [package.json](./package.json). As of 0.6.1, the graph and its samples work without the Unity Serialization package.
 
 ## License Notes
 
